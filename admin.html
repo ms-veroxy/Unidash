@@ -1,1 +1,105 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UniDash — Management</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="admin.css"></head><body class="admin-body"><header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">U</span><span>uni<span class="accent">dash</span><small>MANAGEMENT PORTAL</small></span></a><a class="back-link" href="index.html">← Back to storefront</a></header><main class="admin-main"><div class="admin-title"><div><div class="eyebrow">CONTROL CENTRE</div><h1>Good day, <em>manager.</em></h1><p>Manage your menu and keep campus orders moving.</p></div><span class="demo-pill">LOCAL DEMO MODE</span></div><div class="admin-stats"><div><small>MENU ITEMS</small><b id="statFoods">0</b></div><div><small>AVAILABLE NOW</small><b id="statAvailable">0</b></div><div><small>ORDERS RECEIVED</small><b id="statOrders">0</b></div><div><small>DEMO SALES</small><b id="statSales">KES 0</b></div></div><div class="admin-columns"><section class="admin-panel"><div class="panel-head"><div><small>CATALOGUE</small><h2>Food menu</h2></div><button class="admin-add" id="newFood">+ Add food</button></div><div id="adminFoods" class="admin-food-list"></div></section><section class="admin-panel"><div class="panel-head"><div><small>ORDER WORKFLOW</small><h2>Recent orders</h2></div><button class="refresh-btn" id="refreshOrders">↻ Refresh</button></div><div id="adminOrders"></div></section></div><div class="admin-footnote">Front-end demonstration only. Menu and orders are stored in this browser's local storage, not a shared production database.</div></main><div class="admin-modal" id="foodModal"><form id="foodForm"><button type="button" class="close" id="foodClose">×</button><div class="eyebrow">MENU EDITOR</div><h2 id="foodModalTitle">Add a menu item</h2><input type="hidden" name="id"><label>Food name<input name="name" required></label><label>Category<select name="category"><option>Burgers</option><option>Pizza</option><option>Meals</option><option>Snacks</option><option>Drinks</option></select></label><label>Description<textarea name="description" required></textarea></label><label>Price (KES)<input name="price" type="number" min="1" required></label><label>Image URL<input name="image" type="url" placeholder="https://..."></label><label>Tag<input name="tag" placeholder="STUDENT FAVOURITE"></label><button class="primary full" type="submit">Save menu item</button></form></div><script src="admin.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>UniDash — Management</title>
+            <link rel="stylesheet" href="styles.css">
+            <link rel="stylesheet" href="admin.css">
+        </head>
+        <body class="admin-body">
+            <header class="topbar">
+                <a class="brand" href="index.html">
+                    <span class="brand-mark">U</span>
+                        <span>uni<span class="accent">dash</span>
+                            <small>MANAGEMENT PORTAL</small>
+                            </span>
+                        </a>
+                        <a class="back-link" href="index.html">← Back to storefront</a>
+                        </header>
+                        <main class="admin-main">
+                            <div class="admin-title">
+                                <div>
+                                    <div class="eyebrow">CONTROL CENTRE</div>
+                                        <h1>Good day, <em>manager.</em>
+                                        </h1>
+                                        <p>Manage your menu and keep campus orders moving.</p>
+                                        </div>
+                                        <span class="demo-pill">LOCAL DEMO MODE</span>
+                                        </div>
+                                        <div class="admin-stats">
+                                            <div>
+                                                <small>MENU ITEMS</small>
+                                                    <b id="statFoods">0</b>
+                                                    </div>
+                                                    <div>
+                                                        <small>AVAILABLE NOW</small>
+                                                            <b id="statAvailable">0</b>
+                                                            </div>
+                                                            <div>
+                                                                <small>ORDERS RECEIVED</small>
+                                                                    <b id="statOrders">0</b>
+                                                                    </div>
+                                                                    <div>
+                                                                        <small>DEMO SALES</small>
+                                                                            <b id="statSales">KES 0</b>
+                                                                            </div>
+                                                                        </div>
+                                                                        <div class="admin-columns">
+                                                                            <section class="admin-panel">
+                                                                                <div class="panel-head">
+                                                                                    <div>
+                                                                                        <small>CATALOGUE</small>
+                                                                                            <h2>Food menu</h2>
+                                                                                            </div>
+                                                                                            <button class="admin-add" id="newFood">+ Add food</button>
+                                                                                            </div>
+                                                                                            <div id="adminFoods" class="admin-food-list">
+                                                                                            </div>
+                                                                                        </section>
+                                                                                        <section class="admin-panel">
+                                                                                            <div class="panel-head">
+                                                                                                <div>
+                                                                                                    <small>ORDER WORKFLOW</small>
+                                                                                                        <h2>Recent orders</h2>
+                                                                                                        </div>
+                                                                                                        <button class="refresh-btn" id="refreshOrders">↻ Refresh</button>
+                                                                                                        </div>
+                                                                                                        <div id="adminOrders">
+                                                                                                        </div>
+                                                                                                    </section>
+                                                                                                </div>
+                                                                                                <div class="admin-footnote">Front-end demonstration only. Menu and orders are stored in this browser's local storage, not a shared production database.</div>
+                                                                                                </main>
+                                                                                                <div class="admin-modal" id="foodModal">
+                                                                                                    <form id="foodForm">
+                                                                                                        <button type="button" class="close" id="foodClose">×</button>
+                                                                                                            <div class="eyebrow">MENU EDITOR</div>
+                                                                                                                <h2 id="foodModalTitle">Add a menu item</h2>
+                                                                                                                    <input type="hidden" name="id">
+                                                                                                                    <label>Food name<input name="name" required>
+                                                                                                                    </label>
+                                                                                                                    <label>Category<select name="category">
+                                                                                                                        <option>Burgers</option>
+                                                                                                                            <option>Pizza</option>
+                                                                                                                                <option>Meals</option>
+                                                                                                                                    <option>Snacks</option>
+                                                                                                                                        <option>Drinks</option>
+                                                                                                                                        </select>
+                                                                                                                                    </label>
+                                                                                                                                    <label>Description<textarea name="description" required>
+                                                                                                                                    </textarea>
+                                                                                                                                </label>
+                                                                                                                                <label>Price (KES)<input name="price" type="number" min="1" required>
+                                                                                                                                </label>
+                                                                                                                                <label>Image URL<input name="image" type="url" placeholder="https://...">
+                                                                                                                                </label>
+                                                                                                                                <label>Tag<input name="tag" placeholder="STUDENT FAVOURITE">
+                                                                                                                                </label>
+                                                                                                                                <button class="primary full" type="submit">Save menu item</button>
+                                                                                                                                </form>
+                                                                                                                            </div>
+                                                                                                                            <script src="admin.js">
+                                                                                                                            </script>
+                                                                                                                        </body>
+                                                                                                                    </html>
