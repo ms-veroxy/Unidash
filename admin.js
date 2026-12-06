@@ -321,7 +321,7 @@ function displayOrders() {
 
     orderList.innerHTML = orders.map(function (order) {
         const itemNames = order.items.map(function (item) {
-            return item.quantity + " × " + escapeHTML(item.name);
+            return (item.quantity || item.qty) + " × " + escapeHTML(item.name);
         }).join(", ");
 
         const statuses = ["Received", "Preparing", "On the way", "Delivered", "Cancelled"];
